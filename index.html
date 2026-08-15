@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUNÉA – Nét đẹp riêng của nàng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--brown:#4b2e1e;--cream:#f7f1e8;--gold:#c8862b;--white:#fff;--text:#35251c}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:"Be Vietnam Pro",sans-serif;background:var(--cream);color:var(--text);line-height:1.7}
+h1,h2,h3{font-family:"Playfair Display",serif}
+header{position:fixed;top:0;width:100%;z-index:10;background:rgba(75,46,30,.97);box-shadow:0 3px 18px #0002}
+.navbar{max-width:1200px;margin:auto;min-height:72px;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{color:var(--cream);text-decoration:none;font-family:"Playfair Display";font-size:28px;font-weight:700;letter-spacing:2px}.logo span{color:var(--gold)}
+nav{display:flex;gap:28px}nav a{color:var(--cream);text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+.menu-btn{display:none;border:0;background:transparent;color:var(--cream);font-size:28px}
+.hero{min-height:100vh;padding:140px 24px 80px;display:flex;align-items:center;background:linear-gradient(90deg,#4b2e1ef5,#4b2e1e7a),url("https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1800&q=85") center/cover}
+.hero-content{max-width:1200px;width:100%;margin:auto;color:var(--cream)}.hero small{color:var(--gold);font-weight:700;letter-spacing:3px}.hero h1{max-width:750px;font-size:clamp(48px,8vw,88px);line-height:1.05;margin:16px 0 24px}.hero p{max-width:620px;font-size:18px;margin-bottom:35px;color:#f4e9dc}
+.btn{display:inline-block;padding:14px 28px;border-radius:8px;border:2px solid var(--gold);background:var(--gold);color:#fff;text-decoration:none;font-weight:700;cursor:pointer;transition:.3s}.btn:hover{background:transparent;color:var(--gold);transform:translateY(-2px)}
+section{padding:100px 24px}.container{max-width:1100px;margin:auto}.section-title{text-align:center;margin-bottom:55px}.section-title span{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:3px}.section-title h2{font-size:clamp(34px,5vw,48px);color:var(--brown);margin-top:8px}.section-title p{max-width:600px;margin:12px auto;color:#725c4d}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.card{background:#fff;padding:34px 28px;border-radius:18px;border:1px solid #4b2e1e1a;box-shadow:0 10px 35px #4b2e1e14;display:flex;flex-direction:column;transition:.3s}.card:hover{transform:translateY(-8px)}.card.featured{border:2px solid var(--gold);position:relative}.badge{position:absolute;top:-13px;right:20px;background:var(--gold);color:#fff;padding:5px 13px;border-radius:20px;font-size:11px;font-weight:700}.card h3{color:var(--brown);font-size:28px}.desc{color:#725c4d;font-size:14px;min-height:72px;margin:12px 0 20px}.price{font-size:25px;font-weight:700;color:var(--gold);margin-bottom:25px}.card .btn{width:100%;text-align:center;margin-top:auto}
+#ve-chung-toi{background:#fff}.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about-image{height:480px;border-radius:22px;overflow:hidden;box-shadow:0 15px 40px #4b2e1e26}.about-image img{width:100%;height:100%;object-fit:cover}.about-text span{color:var(--gold);font-weight:700;letter-spacing:3px}.about-text h2{color:var(--brown);font-size:clamp(36px,5vw,52px);line-height:1.15;margin:10px 0 20px}.about-text p{color:#695549;margin-bottom:16px}.features{margin-top:25px;display:grid;gap:13px}.feature{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--brown)}.feature-icon{width:32px;height:32px;display:flex;align-items:center;justify-content:center;background:#f1dfc6;color:var(--gold);border-radius:50%}
+#dat-hang{background:var(--brown)}#dat-hang .section-title h2{color:var(--cream)}#dat-hang .section-title p{color:#ddcfc2}.form-wrapper{max-width:720px;margin:auto;padding:40px;border-radius:20px;background:#5a3826}.form-group{margin-bottom:20px}.form-group label{display:block;margin-bottom:8px;color:var(--cream);font-size:14px;font-weight:600}.form-group input,.form-group select,.form-group textarea{width:100%;padding:14px 15px;border:1px solid #fff3;border-radius:9px;outline:0;background:#fdf9f3;color:var(--text);font:inherit}.form-group textarea{min-height:120px;resize:vertical}.submit-btn{width:100%;margin-top:8px}.success-message{display:none;margin-top:18px;padding:13px;border-radius:8px;background:#d9ead3;color:#285b24;text-align:center;font-size:14px;font-weight:600}
+footer{padding:45px 24px;background:#321e14;color:#d9c9bb}.footer-content{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}footer h3{color:var(--cream);font-size:23px;margin-bottom:12px}footer p{font-size:13px;margin-bottom:7px}footer a{color:#d9c9bb}.copyright{max-width:1100px;margin:35px auto 0;padding-top:20px;border-top:1px solid #fff2;text-align:center;font-size:12px;color:#a89586}
+@media(max-width:800px){.menu-btn{display:block}nav{position:absolute;top:72px;left:0;width:100%;padding:15px 24px 22px;background:var(--brown);display:none;flex-direction:column;gap:0}nav.active{display:flex}nav a{padding:13px 0;border-bottom:1px solid #fff2}.services{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:35px}.about-image{height:360px;order:-1}.footer-content{grid-template-columns:1fr;gap:25px}.form-wrapper{padding:25px 20px}}
+@media(max-width:480px){section{padding:75px 18px}.navbar{padding:0 18px}.logo{font-size:24px}.hero{padding-left:20px;padding-right:20px}.hero p{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="navbar"><a href="#trang-chu" class="logo">LUNÉA<span>.</span></a><button class="menu-btn" id="menuBtn">☰</button><nav id="navMenu"><a href="#trang-chu">Trang chủ</a><a href="#dich-vu">Dịch vụ</a><a href="#ve-chung-toi">Về chúng tôi</a><a href="#dat-hang">Đặt hàng</a></nav></div></header>
+
+<section class="hero" id="trang-chu"><div class="hero-content"><small>THỜI TRANG NỮ • LUNÉA</small><h1>LUNÉA – Nét đẹp riêng của nàng</h1><p>Mặc xinh mỗi ngày – Tỏa sáng theo cách riêng. Những thiết kế tinh tế, hiện đại và dễ phối dành riêng cho phong cách của bạn.</p><a href="#dat-hang" class="btn">Đặt ngay</a></div></section>
+
+<section id="dich-vu"><div class="container"><div class="section-title"><span>DỊCH VỤ CỦA LUNÉA</span><h2>Chọn phong cách của nàng</h2><p>Những gói dịch vụ được thiết kế để giúp bạn lựa chọn trang phục phù hợp và nhanh chóng hơn.</p></div><div class="services">
+<div class="card"><h3>Gói Cơ Bản</h3><p class="desc">Tư vấn lựa chọn trang phục và gợi ý những mẫu quần áo phù hợp với phong cách hằng ngày.</p><div class="price">199.000đ</div><button class="btn choose-btn" data-package="Gói Cơ Bản">Chọn</button></div>
+<div class="card featured"><span class="badge">PHỔ BIẾN</span><h3>Gói Nàng Thơ</h3><p class="desc">Tư vấn outfit hoàn chỉnh gồm trang phục, màu sắc và cách phối phụ kiện theo phong cách cá nhân.</p><div class="price">399.000đ</div><button class="btn choose-btn" data-package="Gói Nàng Thơ">Chọn</button></div>
+<div class="card"><h3>Gói Premium</h3><p class="desc">Tư vấn phong cách cá nhân chuyên sâu và xây dựng outfit phù hợp cho nhiều dịp khác nhau.</p><div class="price">699.000đ</div><button class="btn choose-btn" data-package="Gói Premium">Chọn</button></div>
+</div></div></section>
+
+<section id="ve-chung-toi"><div class="container"><div class="about"><div class="about-image"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Thời trang LUNÉA"></div><div class="about-text"><span>VỀ LUNÉA</span><h2>Đẹp theo cách của chính nàng.</h2><p>LUNÉA được tạo nên với mong muốn mang đến những lựa chọn thời trang nữ hiện đại, thanh lịch và dễ ứng dụng trong cuộc sống.</p><p>Chúng tôi tin rằng thời trang không phải để bạn trở thành một ai khác, mà là cách để bạn tự tin thể hiện phiên bản đẹp nhất của chính mình.</p><div class="features"><div class="feature"><span class="feature-icon">✓</span>Tư vấn tận tâm theo phong cách cá nhân</div><div class="feature"><span class="feature-icon">✓</span>Thiết kế hiện đại, dễ phối đồ</div><div class="feature"><span class="feature-icon">✓</span>Chất lượng được ưu tiên hàng đầu</div></div></div></div></div></section>
+
+<section id="dat-hang"><div class="container"><div class="section-title"><span>ĐẶT HÀNG</span><h2>Để LUNÉA chăm chút cho nàng</h2><p>Điền thông tin bên dưới, chúng tôi sẽ liên hệ lại để xác nhận đơn hàng.</p></div><div class="form-wrapper"><form id="orderForm">
+<div class="form-group"><label for="name">Họ tên *</label><input id="name" required placeholder="Nhập họ và tên"></div>
+<div class="form-group"><label for="phone">SĐT *</label><input id="phone" type="tel" required placeholder="Ví dụ: 0901 234 567"></div>
+<div class="form-group"><label for="package">Gói dịch vụ *</label><select id="package" required><option value="">-- Chọn gói dịch vụ --</option><option>Gói Cơ Bản</option><option>Gói Nàng Thơ</option><option>Gói Premium</option></select></div>
+<div class="form-group"><label for="note">Ghi chú</label><textarea id="note" placeholder="Bạn muốn LUNÉA tư vấn thêm điều gì?"></textarea></div>
+<button type="submit" class="btn submit-btn">Gửi yêu cầu</button><div class="success-message" id="successMessage">✨ Cảm ơn bạn! LUNÉA đã nhận được yêu cầu và sẽ liên hệ sớm nhất.</div>
+</form></div></div></section>
+
+<footer><div class="footer-content"><div><h3>LUNÉA.</h3><p>Mặc xinh mỗi ngày – Tỏa sáng theo cách riêng.</p><p>Thời trang nữ hiện đại dành cho nàng.</p></div><div><h3>Liên hệ</h3><p>SĐT: <a href="tel:0901234567">0901 234 567</a></p><p>Zalo: <a href="https://zalo.me/" target="_blank">LUNÉA Fashion</a></p><p>Facebook: <a href="https://www.facebook.com/" target="_blank">LUNÉA Fashion</a></p></div><div><h3>Địa chỉ</h3><p>123 Nguyễn Huệ, Quận 1, Thành phố Hồ Chí Minh</p><p>Mở cửa: 09:00 – 21:00 mỗi ngày</p></div></div><div class="copyright">© 2026 LUNÉA Fashion. All rights reserved.</div></footer>
+
+<script>
+const menuBtn=document.getElementById("menuBtn"),navMenu=document.getElementById("navMenu");
+menuBtn.onclick=()=>{navMenu.classList.toggle("active");menuBtn.textContent=navMenu.classList.contains("active")?"✕":"☰"};
+document.querySelectorAll("#navMenu a").forEach(a=>a.onclick=()=>{navMenu.classList.remove("active");menuBtn.textContent="☰"});
+document.querySelectorAll(".choose-btn").forEach(b=>b.onclick=()=>{document.getElementById("package").value=b.dataset.package;document.getElementById("dat-hang").scrollIntoView({behavior:"smooth"})});
+document.getElementById("orderForm").onsubmit=e=>{e.preventDefault();const p=document.getElementById("phone").value.trim();if(!/^(0|\+84)[0-9\s.-]{8,12}$/.test(p)){alert("Vui lòng nhập số điện thoại hợp lệ.");return}document.getElementById("successMessage").style.display="block";e.target.reset();setTimeout(()=>document.getElementById("successMessage").style.display="none",5000)};
+</script>
+</body>
+</html>
